@@ -14,9 +14,9 @@ Plain static HTML and CSS in English (`/`) and Arabic (`/ar/`, right-to-left). N
 
 Internal links are relative. When an English page changes, update its Arabic counterpart too.
 
-## Custom domain later
+## Domain
 
-Only the absolute URLs need changing: `canonical`, `hreflang` and `og:url` tags in each page, `robots.txt` and `sitemap.xml`. Replace `https://m-gaplab.github.io/gaplab-website/` with the new address, then add the domain in the repository's Pages settings.
+Served at https://gaplab.app (registered and DNS-managed on Cloudflare; `CNAME` file in this repo). The absolute URLs in `canonical`, `hreflang` and `og:url` tags, `robots.txt` and `sitemap.xml` use this address; change them together if the domain ever changes.
 
 ## Run locally
 

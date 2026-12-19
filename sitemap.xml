@@ -1,51 +1,51 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://m-gaplab.github.io/gaplab-website/</loc>
+    <loc>https://gaplab.app/</loc>
     <lastmod>2026-12-19</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://m-gaplab.github.io/gaplab-website/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://m-gaplab.github.io/gaplab-website/ar/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gaplab.app/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://gaplab.app/ar/"/>
   </url>
   <url>
-    <loc>https://m-gaplab.github.io/gaplab-website/ar/</loc>
+    <loc>https://gaplab.app/ar/</loc>
     <lastmod>2026-12-19</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://m-gaplab.github.io/gaplab-website/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://m-gaplab.github.io/gaplab-website/ar/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gaplab.app/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://gaplab.app/ar/"/>
   </url>
   <url>
-    <loc>https://m-gaplab.github.io/gaplab-website/about.html</loc>
+    <loc>https://gaplab.app/about.html</loc>
     <lastmod>2026-12-19</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://m-gaplab.github.io/gaplab-website/about.html"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://m-gaplab.github.io/gaplab-website/ar/about.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gaplab.app/about.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://gaplab.app/ar/about.html"/>
   </url>
   <url>
-    <loc>https://m-gaplab.github.io/gaplab-website/ar/about.html</loc>
+    <loc>https://gaplab.app/ar/about.html</loc>
     <lastmod>2026-12-19</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://m-gaplab.github.io/gaplab-website/about.html"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://m-gaplab.github.io/gaplab-website/ar/about.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gaplab.app/about.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://gaplab.app/ar/about.html"/>
   </url>
   <url>
-    <loc>https://m-gaplab.github.io/gaplab-website/contact.html</loc>
+    <loc>https://gaplab.app/contact.html</loc>
     <lastmod>2026-12-19</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://m-gaplab.github.io/gaplab-website/contact.html"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://m-gaplab.github.io/gaplab-website/ar/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gaplab.app/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://gaplab.app/ar/contact.html"/>
   </url>
   <url>
-    <loc>https://m-gaplab.github.io/gaplab-website/ar/contact.html</loc>
+    <loc>https://gaplab.app/ar/contact.html</loc>
     <lastmod>2026-12-19</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://m-gaplab.github.io/gaplab-website/contact.html"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://m-gaplab.github.io/gaplab-website/ar/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gaplab.app/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://gaplab.app/ar/contact.html"/>
   </url>
   <url>
-    <loc>https://m-gaplab.github.io/gaplab-website/privacy.html</loc>
+    <loc>https://gaplab.app/privacy.html</loc>
     <lastmod>2026-12-19</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://m-gaplab.github.io/gaplab-website/privacy.html"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://m-gaplab.github.io/gaplab-website/ar/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gaplab.app/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://gaplab.app/ar/privacy.html"/>
   </url>
   <url>
-    <loc>https://m-gaplab.github.io/gaplab-website/ar/privacy.html</loc>
+    <loc>https://gaplab.app/ar/privacy.html</loc>
     <lastmod>2026-12-19</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://m-gaplab.github.io/gaplab-website/privacy.html"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://m-gaplab.github.io/gaplab-website/ar/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gaplab.app/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://gaplab.app/ar/privacy.html"/>
   </url>
 </urlset>

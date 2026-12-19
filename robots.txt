@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://m-gaplab.github.io/gaplab-website/sitemap.xml
+Sitemap: https://gaplab.app/sitemap.xml
