@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://m-gaplab.github.io/gaplab-website/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://m-gaplab.github.io/gaplab-website/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://m-gaplab.github.io/gaplab-website/ar/"/>
+  </url>
+  <url>
+    <loc>https://m-gaplab.github.io/gaplab-website/ar/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://m-gaplab.github.io/gaplab-website/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://m-gaplab.github.io/gaplab-website/ar/"/>
+  </url>
+  <url>
+    <loc>https://m-gaplab.github.io/gaplab-website/about.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://m-gaplab.github.io/gaplab-website/about.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://m-gaplab.github.io/gaplab-website/ar/about.html"/>
+  </url>
+  <url>
+    <loc>https://m-gaplab.github.io/gaplab-website/ar/about.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://m-gaplab.github.io/gaplab-website/about.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://m-gaplab.github.io/gaplab-website/ar/about.html"/>
+  </url>
+  <url>
+    <loc>https://m-gaplab.github.io/gaplab-website/contact.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://m-gaplab.github.io/gaplab-website/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://m-gaplab.github.io/gaplab-website/ar/contact.html"/>
+  </url>
+  <url>
+    <loc>https://m-gaplab.github.io/gaplab-website/ar/contact.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://m-gaplab.github.io/gaplab-website/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://m-gaplab.github.io/gaplab-website/ar/contact.html"/>
+  </url>
+  <url>
+    <loc>https://m-gaplab.github.io/gaplab-website/privacy.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://m-gaplab.github.io/gaplab-website/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://m-gaplab.github.io/gaplab-website/ar/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://m-gaplab.github.io/gaplab-website/ar/privacy.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://m-gaplab.github.io/gaplab-website/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://m-gaplab.github.io/gaplab-website/ar/privacy.html"/>
+  </url>
+</urlset>

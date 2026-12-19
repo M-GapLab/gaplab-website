@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page not found — GapLab</title>
+  <meta name="description" content="This page doesn’t exist on the GapLab website.">
+  <meta name="robots" content="noindex">
+  <script>
+    // GitHub Pages serves this page at any missing path, so relative links need
+    // a base: the project folder on github.io, or the root on a custom domain.
+    (function () {
+      var seg = location.pathname.split("/")[1];
+      var root = /\.github\.io$/.test(location.hostname) && seg ? "/" + seg + "/" : "/";
+      var b = document.createElement("base");
+      b.href = root;
+      document.head.appendChild(b);
+    })();
+  </script>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="./" aria-label="GapLab home"><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect width="32" height="32" rx="4" fill="#1c1a16"/><rect x="7" y="7" width="7" height="18" fill="#f6f3ec"/><rect x="18" y="7" width="7" height="18" fill="#c8693a"/></svg><span>GapLab</span></a>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <div class="page-head wrap">
+      <p class="eyebrow">404</p>
+      <h1>Page not found</h1>
+      <p class="lead">This page doesn’t exist. <a href="./">Go to the homepage</a>.</p>
+    </div>
+    <section class="section wrap" lang="ar" dir="rtl" aria-labelledby="ar-404">
+      <h2 id="ar-404">بالعربية</h2>
+      <div class="section-body">
+        <h3>الصفحة غير موجودة</h3>
+        <p>هذه الصفحة غير موجودة. <a href="ar/">انتقل إلى الصفحة الرئيسية</a>.</p>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>© 2026 GapLab · A personal software project</p>
+    </div>
+  </footer>
+</body>
+</html>
